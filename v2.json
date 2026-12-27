@@ -1,0 +1,9 @@
+{
+  "app": "Example",
+  "version": "2",
+  "task": "sample",
+  "system": "windows",
+  "median_us": 40000,
+  "peak_kib": 10000,
+  "binary_bytes": 20000
+}
